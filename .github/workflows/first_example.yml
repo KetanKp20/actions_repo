@@ -9,10 +9,13 @@ jobs:
         - name: checkout repo
           uses: actions/checkout@v4
         - name: Welcome Message
-          run: echo "my first github actions Job"
+          run: |
+            echo "my first github actions Job"
+            ls -ltra
+            cat README.MD
 
-        -  name: List Files
-           run: ls
+        # -  name: List Files
+        #    run: ls
 
-        -  name: Read files
-           run: cat README.md
+        # -  name: Read files
+        #    run: cat README.md
